@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6c0063/v1
 canonical_location: https://kanripo.org/bkk/KR6c0063/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 金剛經鎞
   identifiers:
@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0063_000.yaml, hash: 'sha256:ea8559579c09f32a4d285a2a149bfd32ccf36fc4767085236899036565af3d47'}
-  - {seq: 1, filename: KR6c0063_001.yaml, hash: 'sha256:0e3b03dc6bfb509f128d24ede2d47068b581c3d0547daff93be8afe220fa45f4'}
-  - {seq: 2, filename: KR6c0063_002.yaml, hash: 'sha256:369fd402b0ff6e07e3e77d4f26d0e7662842ec2d650f7ed03e6454ee0cb50b95'}
+  - {seq: 0, filename: KR6c0063_000.yaml, hash: 'sha256:76befd6bc02c17c9b7819c7b00a72851ba5c57201418ac0d50b62d6a6b1d5fef'}
+  - {seq: 1, filename: KR6c0063_001.yaml, hash: 'sha256:5b09dfa28fabba3712e5ba227d553ccca9c96ea48f3ed84e34b58cf701f57df6'}
+  - {seq: 2, filename: KR6c0063_002.yaml, hash: 'sha256:9c482bf3a0c84dfe31469585b0714eadb148e292d64eb29efd3234f7429fee54'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0063_000.markers.yaml, hash: 'sha256:a293db5068c596b33c9b87ab750ca177c6990b9af89b7e09298fe9e5a14365b4'}
-  - {seq: 1, role: markers, filename: assets/KR6c0063_001.markers.yaml, hash: 'sha256:c96f44aeded3dd2d39444af9b1e2d0a1f1d261e12b21de849bda9f611b4d1e5a'}
-  - {seq: 2, role: markers, filename: assets/KR6c0063_002.markers.yaml, hash: 'sha256:3d55d7ed3e6e6d067ac39c322e2d4f738071b291223b821bc301f1920b9b80ac'}
+  - {seq: 0, role: markers, filename: assets/KR6c0063_000.markers.yaml, hash: 'sha256:fba0b59cc8e7d689ab37c8ed952d66582cfc263c6ecd7eca2baf4d75f9637df1'}
+  - {seq: 1, role: markers, filename: assets/KR6c0063_001.markers.yaml, hash: 'sha256:b8f53c3ad802716b0904bf9ddb4af410796bcba2a1ab6358c8a6b2b1a0df3c0f'}
+  - {seq: 2, role: markers, filename: assets/KR6c0063_002.markers.yaml, hash: 'sha256:fc37e37f733256886d413c121d2532a5109355b5dee1a5edac232c3efa94dbf0'}
 table_of_contents:
 - ref:
     seq: 0
@@ -69,4 +69,7 @@ table_of_contents:
   label: 金剛般若波羅蜜經鎞卷下
   type: juan
   level: 1
-hash: sha256:3a77d1db05c53892d18719e1e52bbb554bffd437e1a65593c772b261721ca372
+hash: sha256:ed605c75e2b7377b8f65c9acebfc7a4d1e26318c12f2654826566bac8d2264c1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
