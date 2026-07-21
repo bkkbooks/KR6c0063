@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6c0063_000-X.yaml, hash: 'sha256:ea8559579c09f32a4d285a2a149bfd32ccf36fc4767085236899036565af3d47'}
+  - {seq: 0, filename: KR6c0063_000-X.yaml, hash: 'sha256:f96af70b1ec82093a9408a2030cac2c0de6088d3990b002bb8baad69077ba35e'}
   - {seq: 1, filename: KR6c0063_001-X.yaml, hash: 'sha256:0e3b03dc6bfb509f128d24ede2d47068b581c3d0547daff93be8afe220fa45f4'}
   - {seq: 2, filename: KR6c0063_002-X.yaml, hash: 'sha256:369fd402b0ff6e07e3e77d4f26d0e7662842ec2d650f7ed03e6454ee0cb50b95'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6c0063_000-X.markers.yaml, hash: 'sha256:d093503b96ca5fb6838e78d2d555a85e8ab861e00fb68784f36aa15dd54fca4c'}
+  - {seq: 0, role: markers, filename: assets/KR6c0063_000-X.markers.yaml, hash: 'sha256:645dc6899d230c911a84a88cb67bc11af3c854ea8f7fd094f6162af34c6f9bd2'}
   - {seq: 1, role: markers, filename: assets/KR6c0063_001-X.markers.yaml, hash: 'sha256:d8afd8c999cc75c1df99cabeb89393a1fea03cccdb71d488b402c678cc8ae745'}
   - {seq: 2, role: markers, filename: assets/KR6c0063_002-X.markers.yaml, hash: 'sha256:a7d656b834e413340d6effe96ae29628eca01b8074b464a24b80697c8392a9bc'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0063_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 475-A 金剛鎞序
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6c0063_X_000-mulu-2
     span:
-    - front
+    - body
     - 530
     - 530
   label: 金剛般若波羅蜜經鎞
@@ -67,4 +67,4 @@ table_of_contents:
   label: 金剛般若波羅蜜經鎞卷下
   type: juan
   level: 1
-hash: sha256:8b0b0d850059e73f3bf26647de47249f9fb36b6dc98d1e4f5c03b62a6a7a80c3
+hash: sha256:2670882a2359388665fe5d57918491e744437634dff7c00d5836b686b222dec2
